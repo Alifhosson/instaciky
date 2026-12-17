@@ -1,3 +1,4 @@
 {
-  "api_url": "http://165.99.219.34:5000/"
+  "api_url": "http://165.99.219.34:5000/",
+  "mongo_url": "mongodb+srv://sms_db_user:alif123@sms-pnl-bot.3taccy9.mongodb.net/?appName=sms-pnl-bot"
 }
